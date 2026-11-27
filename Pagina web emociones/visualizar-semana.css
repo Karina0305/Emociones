@@ -1,0 +1,41 @@
+/* Gráfica semanal interactiva, adaptada a la identidad del sitio */
+.week-visualization{--ink:#211f1c;--muted:#79746d;--line:#655c52;max-width:1320px;margin:0 auto;padding:clamp(18px,3vw,34px);color:var(--ink);font-family:var(--sans);background:rgba(247,244,236,.78);border:1px solid rgba(35,31,27,.18);box-shadow:8px 9px 0 rgba(44,37,27,.06)}
+.week-visualization .hint{margin:0 0 12px;font-size:13px;line-height:1.5;color:var(--muted);display:flex;gap:8px;align-items:flex-start}
+.week-visualization .hint i{flex:none;width:10px;height:10px;margin-top:4px;border-radius:50%;background:#FFD84D;border:1px solid #2b2b2b;display:inline-block}
+.week-visualization .scroller{overflow-x:auto;-webkit-overflow-scrolling:touch;position:relative}
+.week-visualization .stage{position:relative;min-width:900px}
+.week-visualization svg{display:block;width:100%;height:auto;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.week-visualization .title{font-family:var(--serif);font-weight:400;font-style:normal;font-size:150px;fill:var(--ink);letter-spacing:-2px}
+.week-visualization .sub{font-size:66px;fill:var(--ink)}
+.week-visualization .graph-intro{font-family:var(--sans);font-size:32px;fill:#5f5b54}
+.week-visualization .tk,.week-visualization .ax{font-size:42px;fill:#3a3834}
+.week-visualization .axis{stroke:var(--line);stroke-width:7;stroke-linecap:square}
+.week-visualization .legc{fill:#e9e2d5;fill-opacity:.9;stroke:#2b2b2b;stroke-width:3}
+.week-visualization .legl{font-size:36px;font-weight:600;letter-spacing:.12em;fill:var(--muted)}
+.week-visualization .legn{font-size:38px;font-weight:600;fill:#2b2b2b}
+.week-visualization .gr{stroke:rgba(33,31,28,.12);stroke-width:2.5}
+.week-visualization .day-sep{stroke:#68707a;stroke-width:2.5;opacity:.18;stroke-dasharray:10 14;pointer-events:none}
+.week-visualization .gr.maj{stroke:rgba(33,31,28,.22);stroke-width:3.5}
+.week-visualization .tkm{stroke:#222;stroke-width:5}
+.week-visualization .ring{fill:none;pointer-events:none}
+.week-visualization .ring.main{stroke:#1f1f1f;stroke-width:7}
+.week-visualization .ring.main-halo{stroke:#f7f4ec;stroke-width:15}
+.week-visualization .ring.same{stroke:#1f1f1f;stroke-width:4;stroke-dasharray:14 12;opacity:.55}
+.week-visualization #tip{position:absolute;z-index:5;width:min(290px,calc(100vw - 32px));background:#f7f4ec;border:1px solid rgba(35,31,27,.22);border-radius:12px;box-shadow:0 10px 30px rgba(20,24,30,.15);padding:14px 16px;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .12s ease,transform .12s ease}
+.week-visualization #tip.on{opacity:1;transform:none}
+.week-visualization #tip .top{display:flex;align-items:center;gap:12px}
+.week-visualization #tip .sw{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid #2b2b2b}
+.week-visualization #tip .emo{font-size:22px;font-weight:600;line-height:1.1}
+.week-visualization #tip .hex{font-size:12px;color:var(--muted);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+.week-visualization #tip .meta{margin-top:10px;font-size:14px;color:#444}
+.week-visualization #tip .int{margin-top:8px;display:flex;align-items:center;gap:5px;font-size:13px;color:var(--muted)}
+.week-visualization #tip .int b{width:11px;height:11px;border-radius:50%;border:1.5px solid #2b2b2b;display:inline-block}
+.week-visualization #tip .int b.f{background:#2b2b2b}
+.week-visualization #tip .also{margin-top:8px;font-size:13px;color:var(--muted)}
+@media (pointer:coarse),(max-width:700px){.week-visualization #tip{position:fixed;left:50%;bottom:14px;top:auto!important;transform:translate(-50%,8px);width:min(420px,calc(100vw - 24px))}.week-visualization #tip.on{transform:translate(-50%,0)}}
+@media (prefers-reduced-motion:reduce){.week-visualization #tip{transition:none}}
+@media(max-width:650px){.week-visualization{padding:14px}.week-visualization .hint{font-size:12px}.week-visualization .stage{min-width:900px}}
+
+.visualize-video{position:relative;overflow:hidden;aspect-ratio:16/9;max-width:1320px;margin:0 auto clamp(28px,5vh,56px);padding:0;background:rgba(247,244,236,.78);border:1px solid rgba(35,31,27,.18);box-shadow:8px 9px 0 rgba(44,37,27,.06)}
+.visualize-video iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;background:transparent}
+@media(max-width:650px){.visualize-video{margin-bottom:28px}}
